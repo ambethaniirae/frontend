@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #faf8f5;
+  --bg-cream: #f4efea;
+  --bg-alabaster: #ffffff;
+  --ink-primary: #1c1917;
+  --ink-secondary: #57534e;
+  --ink-muted: #78716c;
+  --accent-champagne: #a68a64;
+  --accent-champagne-dark: #8c714d;
+  --hairline: #e7e2da;
+}
+
+@theme inline {
+  --color-ivory: var(--bg-ivory);
+  --color-cream: var(--bg-cream);
+  --color-alabaster: var(--bg-alabaster);
+  --color-ink: var(--ink-primary);
+  --color-stone-body: var(--ink-secondary);
+  --color-champagne: var(--accent-champagne);
+  --color-hairline: var(--hairline);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-primary);
+  font-family: var(--font-montserrat), system-ui, -apple-system, sans-serif;
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-editorial {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgb(28 25 23 / 0.72);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
